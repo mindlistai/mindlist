@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.2.10
+
+In Claude, the mindlist skill now comes with the mindlist connector, so you don't need this plugin there. If mindlist isn't connected, the skill points you to mindlist.ai/connect/claude.
+
+## 1.2.9
+
+The mindlist skill now says what it does and when it helps, and gives no order to check first: it still looks at your saves when you start a piece of work they may help with.
+
+## 1.2.8
+
+Codex: Separate sign-in instructions for the desktop app and terminal. The mindlist skill now guides you through the correct steps for each.
+
+## 1.2.7
+
+When saves clearly fit what you're working on, it uses them in its answer and cites each one, and still lists them at the end.
+
+## 1.2.6
+
+Claude renamed Customize to Plugins: the steps say Plugins now.
+
 ## 1.2.5
 
 When you browse your saves or catch up on what's new, it lists them for you: only a search and a suggestion show them as cards.

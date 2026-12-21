@@ -4,7 +4,7 @@ Your mindlist saves in Claude and Codex. One install does two things: it connect
 
 ## Use it
 
-Ask "What did I save about pricing pages?", "Use my saves for this", "Turn my saves on onboarding into a brief", or "What's new in my mindlist?". In Claude, connect it once: Customize, Plugins, mindlist, Connectors, Connect, then sign in with the email code mindlist sends.
+Ask "What did I save about pricing pages?", "Use my saves for this", "Turn my saves on onboarding into a brief", or "What's new in my mindlist?". In Claude, you don't need this plugin: connect at https://mindlist.ai/connect/claude and the skill comes with the connector. In the Codex app, open Settings → Plugins → MCPs. Under 'From plugins', find mindlist and click 'Authenticate'.
 
 ## While you work
 
